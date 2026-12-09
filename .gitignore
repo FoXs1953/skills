@@ -17,3 +17,9 @@ __pycache__/
 
 # Private user preferences (keep local)
 /MyPreference/
+
+# Third-party skills installed locally (published in their own repos)
+/Antislop/
+/antislop-*/
+/MyFrontend/
+/harvey/
